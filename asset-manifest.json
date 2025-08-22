@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Bhavyasrinalajala/todo-reactapp.git/static/css/main.e6c13ad2.css",
+    "main.js": "/Bhavyasrinalajala/todo-reactapp.git/static/js/main.1a9e9763.js",
+    "static/js/453.de54d457.chunk.js": "/Bhavyasrinalajala/todo-reactapp.git/static/js/453.de54d457.chunk.js",
+    "index.html": "/Bhavyasrinalajala/todo-reactapp.git/index.html",
+    "main.e6c13ad2.css.map": "/Bhavyasrinalajala/todo-reactapp.git/static/css/main.e6c13ad2.css.map",
+    "main.1a9e9763.js.map": "/Bhavyasrinalajala/todo-reactapp.git/static/js/main.1a9e9763.js.map",
+    "453.de54d457.chunk.js.map": "/Bhavyasrinalajala/todo-reactapp.git/static/js/453.de54d457.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.1a9e9763.js"
+  ]
+}
